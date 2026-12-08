@@ -1,0 +1,37 @@
+
+<resources>
+<string name="app_name">Jeu de Mémoire</string>
+
+<!-- HomeActivity -->
+<string name="home_title">Jeu de Mémoire</string>
+<string name="hint_pseudo">Entrez votre pseudo</string>
+<string name="label_difficulty">Niveau de difficulté</string>
+<string name="btn_play">Jouer</string>
+<string name="btn_scores">Meilleurs scores</string>
+<string name="difficulty_easy">Facile</string>
+<string name="difficulty_medium">Moyen</string>
+<string name="difficulty_hard">Difficile</string>
+
+<!-- GameActivity -->
+<string name="game_title">Partie en cours</string>
+<string name="label_time">Temps restant : %1$ds</string>
+<string name="label_moves">Coups : %1$d</string>
+<string name="label_pairs">Paires : %1$d / %2$d</string>
+
+<!-- ResultActivity -->
+<string name="result_title">Résultat</string>
+<string name="btn_replay">Rejouer</string>
+<string name="btn_home">Accueil</string>
+<string name="result_win">Bravo ! Vous avez gagné !</string>
+<string name="result_lose">Temps écoulé !</string>
+
+<!-- ScoresActivity -->
+<string name="scores_title">Meilleurs scores</string>
+<string name="btn_reset_scores">Réinitialiser</string>
+<string name="btn_back">Retour</string>
+
+<!-- Menu -->
+<string name="menu_about">À propos</string>
+<string name="menu_reset">Réinitialiser</string>
+<string name="menu_settings">Paramètres</string>
+</resources>
